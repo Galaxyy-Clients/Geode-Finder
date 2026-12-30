@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "geodefinder",
+  "version": "2.0.0",
+  "name": "Geode Finder",
+  "description": "Highlights fully grown amethyst clusters in geodes.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.geodefinder.GeodeFinder"] },
+  "depends": { "minecraft": ">=26.4 <26.5", "fabricloader": ">=0.20.1", "fabric-api": "*" }
+}
